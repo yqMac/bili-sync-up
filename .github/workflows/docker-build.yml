@@ -34,7 +34,7 @@ on:
       push_to_cnb:
         description: '推送到 CNB.Cool'
         required: false
-        default: true
+        default: false
         type: boolean
       platforms:
         description: '构建平台'
@@ -48,7 +48,7 @@ on:
 
 env:
   REGISTRY: docker.io
-  IMAGE_NAME: qq1582185982/bili-sync
+  IMAGE_NAME: yqmac/bili-sync
   CNB_REGISTRY: docker.cnb.cool
   CNB_IMAGE_NAME: sviplk.com/docker/bili-sync
 
